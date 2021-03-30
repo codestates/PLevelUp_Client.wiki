@@ -1,4 +1,4 @@
-- [Home](https://github.com/codestates/FindMe-client/wiki)
+- [Home]
 * Team
   * [Worklog]
   * [Team Rule]

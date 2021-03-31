@@ -1,6 +1,6 @@
 - [Home](https://github.com/codestates/PLevelUp_Client/wiki)
 * Team
-  * [Worklog]
+  * [Worklog](https://github.com/codestates/PLevelUp_Client/wiki/Member)
   * [Team Rule]
 * Project
   * [Requirements]

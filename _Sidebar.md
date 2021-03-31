@@ -1,7 +1,7 @@
 - [Home](https://github.com/codestates/PLevelUp_Client/wiki)
 * Team
   * [Worklog](https://github.com/codestates/PLevelUp_Client/wiki/Member)
-  * [Team Rule]
+  * [Team Rule](https://github.com/codestates/PLevelUp_Client/wiki/Team-Rules)
 * Project
   * [Requirements]
   * [Prototype & Wireframe]

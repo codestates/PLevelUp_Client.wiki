@@ -5,7 +5,7 @@
 * Project
   * [Requirements]
   * [Prototype & Wireframe]
-  * [API Documents]
+  * [API Documents](https://github.com/codestates/PLevelUp_Client/wiki/API-Document)
   * [DB Schema](https://github.com/codestates/PLevelUp_Client/wiki/DB-Schema)
   * [Flow Chart]
   * Final View

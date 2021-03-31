@@ -1,4 +1,4 @@
-- [Home]
+- [Home](https://github.com/codestates/PLevelUp_Client/wiki)
 * Team
   * [Worklog]
   * [Team Rule]

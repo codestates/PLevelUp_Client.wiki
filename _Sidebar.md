@@ -4,7 +4,7 @@
   * [Team Rule](https://github.com/codestates/PLevelUp_Client/wiki/Team-Rules)
 * Project
   * [Requirements](https://github.com/codestates/PLevelUp_Client/wiki/Requirements)
-  * [Prototype & Wireframe]
+  * [Prototype & Wireframe](https://github.com/codestates/PLevelUp_Client/wiki/Wireframe)
   * [API Documents](https://github.com/codestates/PLevelUp_Client/wiki/API-Document)
   * [DB Schema](https://github.com/codestates/PLevelUp_Client/wiki/DB-Schema)
   * [Flow Chart](https://github.com/codestates/PLevelUp_Client/wiki/Flow-Chart)

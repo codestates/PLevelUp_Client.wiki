@@ -1,7 +1,5 @@
 # Requirements
 
-<br>
-
 # Bare-minimum
 - CSS 반응형 구현
 

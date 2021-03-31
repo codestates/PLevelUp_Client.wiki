@@ -7,6 +7,6 @@
   * [Prototype & Wireframe]
   * [API Documents](https://github.com/codestates/PLevelUp_Client/wiki/API-Document)
   * [DB Schema](https://github.com/codestates/PLevelUp_Client/wiki/DB-Schema)
-  * [Flow Chart]
+  * [Flow Chart](https://github.com/codestates/PLevelUp_Client/wiki/Flow-Chart)
   * Final View
 - 기술 레퍼런스

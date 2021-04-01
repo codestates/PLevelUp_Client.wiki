@@ -4,9 +4,9 @@
 * 주말일정: 기본적으로 자유보장, 금요일에 이슈상황 공유 후 필요하면 주말 중 하루 회의일정 잡기
 * 점심시간은 꼭 지키기! (12-13시)  
 * 기록/회고: 
- > 팀: 매주 화/금 KPT회고 (Github Issue),   
+ > 팀: 매주 화/금 KPT회고 (Github Issue)   
  > 개인: Wiki의 Dev-log 또는 블로그에 기록하기  
-* 이슈상황이나 논의사항은 Github Discussion 또는 Slack 으로 공윺하기
+* 이슈상황이나 논의사항은 Github Discussion 또는 Slack 으로 공유하기
 * 개별 진행상황 공유: Notion의 Schedule 페이지에 정리 및 공유하기
 * 물어보는 거 어려워하지 말기!
 <br>

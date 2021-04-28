@@ -4,7 +4,7 @@
 <br>
 
 <details>
-<summary>김민정💛 </summary>
+<summary>김민정 💛 </summary>
 <div markdown="1">
 <br>
 

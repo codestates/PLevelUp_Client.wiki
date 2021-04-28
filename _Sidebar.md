@@ -2,7 +2,7 @@
 * Team 🙆🏻‍♀️
   * [Worklog](https://github.com/codestates/PLevelUp_Client/wiki/Member)
   * [Team Rule](https://github.com/codestates/PLevelUp_Client/wiki/Team-Rules)
-* Project 🧚🏻
+* Project ⭐️
   * [Requirements](https://github.com/codestates/PLevelUp_Client/wiki/Requirements)
   * [Prototype & Wireframe](https://github.com/codestates/PLevelUp_Client/wiki/Wireframe)
   * [API Documents](https://github.com/codestates/PLevelUp_Client/wiki/API-Document)
